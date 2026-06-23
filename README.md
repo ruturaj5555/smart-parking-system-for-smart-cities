@@ -64,7 +64,7 @@ source venv/bin/activate     # macOS / Linux
 pip install -r requirements.txt
 python app.py
 ```
-The API server will start at **http://127.0.0.1:5000**
+
 
 ### 3. Set up the frontend
 Open a new terminal window for this step:
@@ -73,7 +73,7 @@ cd frontend
 npm install
 npm run dev
 ```
-The web app will be available at **http://localhost:3000**
+
 
 ### 4. Launch the app
 Visit `http://localhost:3000` in your browser and you're in.
